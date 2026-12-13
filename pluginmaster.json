@@ -103,8 +103,8 @@
     "Author": "AemiliusXIV",
     "Name": "Clarion",
     "Punchline": "Save and apply Party Finder recruitment presets instantly.",
-    "Description": "Store a full Party Finder recruitment setup (duty, job slots, description, objective, loot rule, one player per job, language, and more) as a named preset and apply it in one go, instead of filling the form out by hand every time.\n\nFill a preset and review it, or fill and post the party in a single click. Optional auto-refresh keeps an active listing alive near the end of its hour, with the windows closed, and leaves your away status alone.\n\nOpen the Recruitment Criteria form (Recruit Members) to save or apply. Use /clarion.",
-    "Changelog": "Maintenance update for patch 7.57.",
+    "Description": "Store a full Party Finder recruitment setup (duty, job slots, description, objective, loot rule, one player per job, language, and more) as a named preset and apply it in one go, instead of filling the form out by hand every time.\n\nFill a preset and review it, or fill and post the party in a single click. Optional auto-refresh keeps an active listing alive near the end of its hour, with the windows closed, and leaves your away status alone.\n\nApplying opens Party Finder and the recruitment form for you. To save a preset, open the Recruitment Criteria form first. Use /clarion.",
+    "Changelog": "Auto-refresh no longer fires early after you open someone else's listing. Fill & recruit now stops instead of posting if the preset's duty can't be selected, and duties further down long lists like Dungeons are found. Clarion warns you in chat if auto-refresh keeps failing. Clicking Fill & recruit twice no longer posts twice, and the quick pop-up stays hidden while a refresh runs. Removed the Plugin enabled checkbox; Dalamud's own toggle does that job.",
     "Tags": [
       "party",
       "party finder",
@@ -116,7 +116,7 @@
       "Utility"
     ],
     "InternalName": "Clarion",
-    "AssemblyVersion": "0.1.0.4",
+    "AssemblyVersion": "0.1.0.5",
     "RepoUrl": "https://github.com/AemiliusXIV/Clarion",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
