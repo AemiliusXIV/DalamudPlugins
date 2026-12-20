@@ -7,10 +7,12 @@ Custom plugin repository for [Dalamud](https://github.com/goatcorp/Dalamud).
 In-game, go to **ESC → Dalamud Settings → Experimental → Custom Plugin Repositories** and add:
 
 ```
-https://aemiliusxiv.github.io/DalamudPlugins/pluginmaster.json
+https://plugins.aemiliusxiv.com/pluginmaster.json
 ```
 
 All plugins listed below will then appear in your Plugin Installer and update automatically (if enabled).
+
+Already using the old `github.io` link? It still works, so you don't have to change anything.
 
 > **Note:** Plugins in this repository that are forks of existing plugins cannot run alongside their original. Before enabling a fork, please disable the original plugin first. Your existing settings and data should carry over automatically.
 
